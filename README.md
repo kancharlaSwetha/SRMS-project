@@ -1,0 +1,1 @@
+A Student Result Management System designed to store, manage, and display student academic records efficiently. It automates result calculation, improves accuracy, and provides easy access for admins and students.
